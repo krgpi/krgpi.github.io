@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      // GitHub Pages での SPA アドレス解決用
+      (() => {
+        const query = window.location.search;
+        if (query.startsWith('?p=')) {
+          const route = decodeURIComponent(query.substr(3));
+          window.history.replaceState(null, null, route);
+        }
+      })();
+    </script>
+    <script>
+      // TypeKit
+      ((d) => {
+        var config = {
+          kitId: 'hhl1kga',
+          scriptTimeout: 3000,
+          async: true
+        },
+          h = d.documentElement, t = setTimeout(() => { h.className = h.className.replace(/\bwf-loading\b/g, "") + " wf-inactive"; }, config.scriptTimeout), tk = d.createElement("script"), f = false, s = d.getElementsByTagName("script")[0], a; h.className += " wf-loading"; tk.src = 'https://use.typekit.net/' + config.kitId + '.js'; tk.async = true; tk.onload = tk.onreadystatechange = function () { a = this.readyState; if (f || a && a != "complete" && a != "loaded") return; f = true; clearTimeout(t); try { Typekit.load(config) } catch (e) { } }; s.parentNode.insertBefore(tk, s)
+      })(document);
+    </script>
+    <link rel="icon" href="/polarisetter-icon-ios.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#000020" />
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani&amp;display=swap" rel="stylesheet" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Polarisetter - 天体観測のための真北＆水平コンパスアプリ (iOS) | Karaage's Library</title>
+    <meta name="description" content="Polarisetter は天体望遠鏡を屋外で組み立てるときに「真北」と「水平」をひと目で確認できる、観測者のための iOS 向け補助コンパスアプリです。磁北を真北に補正し、水平インジケーターと組み合わせることで、赤道儀の極軸合わせや三脚のセッティングを暗闇の中でもスムーズに進められます。暗順応を妨げない赤い文字×黒背景の UI を採用しています。" />
+    <meta name="keywords" content="Karaage, からあげ, krgpi, Yuki NOAKI, 野秋, エンジニア, ソフトウェアエンジニア, プロダクトマネージャー, Product Manager, 株式会社IDEOJ, IDEOJ, カギスル, CoeFont, DeskStick, ポートフォリオ, フリーランス, iOSエンジニア, macOSエンジニア, Webエンジニア, スタートアップ" />
+    <meta name="author" content="Karaage / Yuki NOAKI" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://krgpi.github.io/works/polarisetter/" />
+    <link rel="alternate" hreflang="ja" href="https://krgpi.github.io/works/polarisetter/" />
+    <link rel="alternate" hreflang="en" href="https://krgpi.github.io/works/polarisetter/en/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Karaage's Library" />
+    <meta property="og:title" content="Polarisetter - 天体観測のための真北＆水平コンパスアプリ (iOS) | Karaage's Library" />
+    <meta property="og:description" content="Polarisetter は天体望遠鏡を屋外で組み立てるときに「真北」と「水平」をひと目で確認できる、観測者のための iOS 向け補助コンパスアプリです。磁北を真北に補正し、水平インジケーターと組み合わせることで、赤道儀の極軸合わせや三脚のセッティングを暗闇の中でもスムーズに進められます。暗順応を妨げない赤い文字×黒背景の UI を採用しています。" />
+    <meta property="og:url" content="https://krgpi.github.io/works/polarisetter/" />
+    <meta property="og:image" content="https://krgpi.github.io/polarisetter-screenshot.png" />
+    <meta property="og:image:alt" content="Polarisetter - 天体観測のための真北＆水平コンパスアプリ (iOS) | Karaage's Library" />
+    <meta property="og:image:width" content="1024" />
+    <meta property="og:image:height" content="1024" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta property="og:locale:alternate" content="en_US" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:site" content="@krgpi" />
+    <meta name="twitter:creator" content="@krgpi" />
+    <meta name="twitter:title" content="Polarisetter - 天体観測のための真北＆水平コンパスアプリ (iOS) | Karaage's Library" />
+    <meta name="twitter:description" content="Polarisetter は天体望遠鏡を屋外で組み立てるときに「真北」と「水平」をひと目で確認できる、観測者のための iOS 向け補助コンパスアプリです。磁北を真北に補正し、水平インジケーターと組み合わせることで、赤道儀の極軸合わせや三脚のセッティングを暗闇の中でもスムーズに進められます。暗順応を妨げない赤い文字×黒背景の UI を採用しています。" />
+    <meta name="twitter:image" content="https://krgpi.github.io/polarisetter-screenshot.png" />
+
+    <!-- JSON-LD: Person -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Karaage",
+      "alternateName": ["からあげ", "Yuki NOAKI", "krgpi"],
+      "jobTitle": "Software Engineer",
+      "url": "https://krgpi.github.io/",
+      "image": "https://krgpi.github.io/icon.png",
+      "sameAs": [
+        "https://twitter.com/krgpi",
+        "https://ideoj.co.jp"
+      ],
+      "worksFor": [
+        {
+          "@type": "Organization",
+          "name": "株式会社IDEOJ",
+          "alternateName": "IDEOJ Inc.",
+          "url": "https://ideoj.co.jp"
+        },
+        {
+          "@type": "Organization",
+          "name": "CoeFont Co., Ltd."
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Tokyo",
+        "addressCountry": "JP"
+      },
+      "description": "東京を拠点に活動するソフトウェアエンジニア。スタートアップの立ち上げや成長を、エンジニアリングとプロダクトマネジメントで支える。"
+    }
+    </script>
+    <script type="module" crossorigin src="/assets/main-CvLQ3d8_.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-DOzLiCRV.css">
+  </head>
+  <body>
+    <div id="root" data-prerendered-path="/works/polarisetter/"><link rel="preload" as="image" href="/polarisetter-icon-ios.png"/><link rel="preload" as="image" href="/app-store-badge-ja.svg"/><section class="bg-krg-bg-gray flex flex-col min-h-screen justify-between"><div class="text-center font-raj"><div id="header" class="bg-krg-bg-slate"><p class="text-white text-3xl py-2"><a href="/" data-discover="true">Karaage&#x27;s Library</a></p><a class="text-krg-link-orange hover:underline px-4" href="/" data-discover="true">Home</a><a class="text-krg-link-orange hover:underline px-4" href="/works" data-discover="true">Works</a><a class="text-krg-link-orange hover:underline px-4" href="/career" data-discover="true">Career</a><a class="text-krg-link-orange hover:underline px-4" href="/activities" data-discover="true">Links</a></div></div><main class="mb-auto text-white prose prose-invert max-w-none w-full"><div class="space-y-4"><div class="relative w-full bg-black min-h-96"><div class="absolute inset-0 bg-linear-to-t from-gray-900 to-transparent"></div><div class="relative mx-auto max-w-3xl min-h-96"><a href="/works/polarisetter/en/" class="absolute top-4 right-4 z-10 inline-flex items-center gap-1 text-krg-link-orange font-bold text-sm sm:text-base hover:underline drop-shadow-lg">English version →</a><div class="flex flex-col items-start justify-center min-h-96 px-4 py-8 gap-3 [&amp;&gt;*]:drop-shadow-lg"><h1 class="flex items-center gap-3 sm:gap-4 text-white text-4xl sm:text-6xl font-bold break-words drop-shadow-2xl drop-shadow-black/80 leading-none"><img src="/polarisetter-icon-ios.png" alt="" aria-hidden="true" width="96" height="96" class="block w-[1.2em] h-[1.2em] shrink-0 rounded-2xl drop-shadow-xl drop-shadow-black/40"/><span>Polarisetter</span></h1><p class="text-white text-2xl sm:text-4xl font-light break-words">天体観測のための、真北＆水平コンパス。</p><p class="text-white text-xl sm:text-2xl font-light break-words">天体望遠鏡を組み立てるときの「真北」と「水平」を 1 画面で。</p><div class="mt-2 flex flex-wrap gap-x-4 gap-y-2"><div class="flex flex-col gap-1"><span class="text-white/80 text-xs font-semibold tracking-wide uppercase leading-4 h-4">iPhone / iPad</span><a href="https://apps.apple.com/app/id6766741368" target="_blank" rel="noopener noreferrer" aria-label="App Store で Polarisetter をダウンロード" class="inline-flex items-center focus:outline-none focus:ring-4 focus:ring-orange-300 rounded-lg h-12"><img src="/app-store-badge-ja.svg" alt="App Store からダウンロード" class="h-12 w-auto"/></a></div></div><p class="text-white text-sm">iOS 15.6+ / iPadOS 15.6+ / 無料 / オフライン動作 / 位置情報は端末内のみで使用</p></div></div></div><div class="max-w-3xl mx-auto px-4 py-8 sm:py-12 space-y-8 w-full"><section aria-label="Support and follow" class="grid grid-cols-1 sm:grid-cols-2 gap-4"><a href="https://paypal.me/krgpi?country.x=JP&amp;locale.x=ja_JP" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center gap-1 rounded-xl bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-bold px-6 py-6 text-center shadow-lg hover:scale-[1.02] transition-transform focus:outline-none focus:ring-4 focus:ring-yellow-200"><span class="text-2xl">☕ Buy me a coffee</span><span class="text-sm font-normal">PayPal で開発を支援する / Support development via PayPal</span></a><a href="https://twitter.com/krgpi" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center gap-1 rounded-xl bg-black hover:bg-gray-800 text-white font-bold px-6 py-6 text-center shadow-lg border border-white/20 hover:scale-[1.02] transition-transform focus:outline-none focus:ring-4 focus:ring-white/30"><span class="text-2xl">𝕏 Follow @krgpi</span><span class="text-sm font-normal">最新リリースのお知らせを受け取る / Get release updates on X</span></a></section><div><h2 class="text-white mb-4 border-b border-b-gray-200 pb-1 pt-2 text-2xl font-medium text-primary">Polarisetter とは</h2>
+<p class="mb-4 text-sm text-white">Polarisetter は、天体望遠鏡を屋外で組み立てるときに「真北」と「水平」をひと目で確認できる、観測者のための補助コンパスです。赤道儀の極軸合わせには磁北ではなく真北が必要で、同時に三脚を水平に立てる必要があります。Polarisetter はこの 2 つの作業を 1 画面に集約し、暗闇の中でもセッティングを素早く進められるよう作られています。</p>
+<h2 class="text-white mb-4 border-b border-b-gray-200 pb-1 pt-2 text-2xl font-medium text-primary">特徴</h2>
+<h3 class="text-white mb-2 py-1 text-xl font-bold">真北を表示</h3>
+<p class="mb-4 text-sm text-white">端末のジャイロ・地磁気センサーと現在地の緯度経度から偏角を補正し、真北方向を表示します。地図アプリの「コンパス」よりも望遠鏡セッティングに必要な情報に絞ってあります。</p>
+<h3 class="text-white mb-2 py-1 text-xl font-bold">水平インジケーター</h3>
+<p class="mb-4 text-sm text-white">端末の傾きをリアルタイムに表示。三脚の脚を伸ばす過程でデバイスを置けば、水平が出た瞬間が分かります。</p>
+<h3 class="text-white mb-2 py-1 text-xl font-bold">暗順応を妨げない UI</h3>
+<p class="mb-4 text-sm text-white">黒背景に赤い文字。明るい画面を見ると瞳孔が閉じてしまい、せっかく暗闇に慣れた目が星を見えにくくします。Polarisetter は天体観測者向けに古くから知られる「赤色照明」のセオリーをそのまま画面に持ち込みました。</p>
+<h3 class="text-white mb-2 py-1 text-xl font-bold">オフラインで動作</h3>
+<p class="mb-4 text-sm text-white">通信は不要です。位置情報は端末内で偏角の計算に使うだけで、外部サーバーには送られません。</p>
+<h2 class="text-white mb-4 border-b border-b-gray-200 pb-1 pt-2 text-2xl font-medium text-primary">こんな人におすすめ</h2>
+<ul class="mb-4 list-inside list-disc text-sm text-white marker:text-white">
+<li class="pl-2 text-white marker:text-white">天体望遠鏡で星雲・星団・惑星などを撮影 / 観測する人</li>
+<li class="pl-2 text-white marker:text-white">赤道儀の極軸合わせをスムーズにこなしたい人</li>
+<li class="pl-2 text-white marker:text-white">暗闇のなかでまぶしい画面を点けたくない人</li>
+<li class="pl-2 text-white marker:text-white">キャンプや登山など、明るい画面を避けたい屋外アクティビティ全般</li>
+</ul>
+<h2 class="text-white mb-4 border-b border-b-gray-200 pb-1 pt-2 text-2xl font-medium text-primary">使い方</h2>
+<ol class="mb-4 list-inside list-decimal text-sm text-white marker:text-white">
+<li class="pl-2 text-white marker:text-white">屋外の見通しのよい場所で Polarisetter を起動します。</li>
+<li class="pl-2 text-white marker:text-white">求められたら位置情報の利用を許可してください。真北を算出するために緯度経度を使います（外部送信なし）。</li>
+<li class="pl-2 text-white marker:text-white">端末を水平な台や三脚雲台に置き、画面の方位指示に合わせて望遠鏡をセッティングします。</li>
+</ol>
+<h2 class="text-white mb-4 border-b border-b-gray-200 pb-1 pt-2 text-2xl font-medium text-primary">動作環境</h2>
+<ul class="mb-4 list-inside list-disc text-sm text-white marker:text-white">
+<li class="pl-2 text-white marker:text-white">iOS 15.6 以降</li>
+<li class="pl-2 text-white marker:text-white">位置情報の利用許可（真北計算に必要）</li>
+<li class="pl-2 text-white marker:text-white">iPad / iPhone 両対応</li>
+</ul>
+<h2 class="text-white mb-4 border-b border-b-gray-200 pb-1 pt-2 text-2xl font-medium text-primary">ダウンロード</h2>
+<a href="https://apps.apple.com/app/id6766741368" target="_blank" rel="noopener noreferrer" class="not-prose group my-4 flex items-center gap-4 -mx-2 rounded-lg px-2 py-2 text-sm font-sans hover:bg-white/5"><img src="/app-store-badge-ja.svg" alt="" aria-hidden="true" class="shrink-0 w-12 h-12 rounded-xl" loading="lazy" decoding="async"/><span class="flex-1"><span class="block"></span><span class="block"></span></span><span aria-hidden="true" class="shrink-0 text-gray-400 transition-transform group-hover:translate-x-1 group-hover:text-krg-link-orange">→</span></a>
+<h2 class="text-white mb-4 border-b border-b-gray-200 pb-1 pt-2 text-2xl font-medium text-primary">感想・バグ報告・お問い合わせ</h2>
+<p class="mb-4 text-sm text-white"><a class="text-primary underline text-krg-link-orange" rel="noopener noreferrer" target="_blank" href="https://twitter.com/krgpi">Twitter(@krgpi)</a> または karaage01[at]outlook.jp までお気軽にどうぞ。</p></div></div></div></main><footer class="bg-krg-bg-slate p-2 font-raj text-center"><p class="text-white">© 2016-<!-- -->2026<!-- --> Yuki NOAKI</p><div class="space-x-2"><a class="text-krg-link-orange hover:underline" href="/privacy" data-discover="true">Privacy Policy</a></div></footer></section> <script>window.__staticRouterHydrationData = JSON.parse("{\"loaderData\":{},\"actionData\":null,\"errors\":null}");</script></div>
+  </body>
+</html>
